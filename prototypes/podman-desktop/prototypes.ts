@@ -55,4 +55,15 @@ export const podmanDesktopPrototypes: Prototype[] = [
     status: 'In Progress',
     lastUpdated: 'Jul 15, 2026',
   },
+  {
+    name: 'Tabbed Navigation',
+    project: 'Tabbed Navigation',
+    product: 'Podman Desktop',
+    description: 'A design proposal for a browser-style tabbed workspace in Podman Desktop, letting users keep resources, pages, extensions, and documentation open side by side, each with its own navigation history.',
+    externalUrl: 'https://github.com/podman-desktop/podman-desktop/pull/19916',
+    buttonLabel: 'View PR',
+    path: '',
+    status: 'In Progress',
+    lastUpdated: 'Nov 4, 2026',
+  },
 ]
