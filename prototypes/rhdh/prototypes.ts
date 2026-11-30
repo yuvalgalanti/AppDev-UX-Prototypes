@@ -179,6 +179,18 @@ export const rhdhPrototypes: Prototype[] = [
     lastUpdated: 'Jun 23, 2026',
   },
   {
+    name: 'AI Search',
+    project: 'Global Search & AI-Assisted Discovery',
+    product: 'RHDH',
+    description:
+      'AI-assisted global search for Red Hat Developer Hub. The global header field accepts natural-language questions, shows AI suggestions, application health and components with CI/CD status, and opens a BUI results page with a filter rail, result-type tabs, kind icons, truncated descriptions with tooltips, pagination, confidence chips, loading and error states. Includes a grouped Try it menu for demo scenarios.',
+    externalUrl: 'https://search-d19dc6.pages.redhat.com/',
+    buttonLabel: 'Launch prototype (VPN required)',
+    path: '',
+    status: 'Active',
+    lastUpdated: 'Nov 30, 2026',
+  },
+  {
     name: 'RHDH Designer Onboarding',
     project: 'Agent skill',
     product: 'RHDH',
