@@ -66,17 +66,4 @@ export const podmanDesktopPrototypes: Prototype[] = [
     status: 'In Progress',
     lastUpdated: 'Nov 4, 2026',
   },
-  {
-    name: 'Podman Desktop UX Designer',
-    project: 'Agent skill',
-    product: 'Podman Desktop',
-    description:
-      'Agent skill for Cursor, Claude Code and Codex for designing and prototyping Podman Desktop UI inside the real repository: production parity, four-theme and accessibility checks, surface and settings guidance, draft proposal PR handoff, and a reusable prototype switcher.',
-    externalUrl: 'https://gitlab.cee.redhat.com/uxd/uxd-productivity-skills/-/blob/main/skills/podman-desktop-ux-designer/SKILL.md',
-    buttonLabel: 'View skill (VPN required)',
-    path: '',
-    tags: [{ label: 'AI skill', color: 'yellow', icon: 'stars' }],
-    status: 'Active',
-    lastUpdated: 'Dec 3, 2026',
-  },
 ]
