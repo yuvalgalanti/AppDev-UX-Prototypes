@@ -191,6 +191,18 @@ export const rhdhPrototypes: Prototype[] = [
     lastUpdated: 'Nov 30, 2026',
   },
   {
+    name: 'Configurations',
+    project: 'First-Run Setup & Instance Configuration',
+    product: 'RHDH',
+    description:
+      'First-run setup wizard and Day 2 configuration management for Red Hat Developer Hub. Guides administrators through import, theme, backend, sign-in, Git, catalog, plugins, templates and docs, search, notifications, and review, then keeps the same settings editable under Administration > Configuration with synchronized YAML, validation, and secret-safe export.',
+    externalUrl: 'https://configurations-047b34.pages.redhat.com/',
+    buttonLabel: 'Launch prototype (VPN required)',
+    path: '',
+    status: 'Active',
+    lastUpdated: 'Dec 30, 2026',
+  },
+  {
     name: 'RHDH Designer Onboarding',
     project: 'Agent skill',
     product: 'RHDH',
